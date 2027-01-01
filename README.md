@@ -4,9 +4,9 @@ Registros de muertes clasificadas como homicidio en el Sistema Informático Naci
 
 **[Explorar los datos en el visualizador](https://mauriciolaser.github.io/sinadef-homicidios/)**
 
-- **Última actualización:** 2026-12-30 (hora de Perú)
-- **Homicidio más reciente registrado:** 2026-12-28
-- **Total de registros:** 14 719
+- **Última actualización:** 2026-12-31 (hora de Perú)
+- **Homicidio más reciente registrado:** 2026-12-30
+- **Total de registros:** 14 728
 
 ## Archivos
 
@@ -15,14 +15,14 @@ Registros de muertes clasificadas como homicidio en el Sistema Informático Naci
 
 | Año | Homicidios |
 | --- | ---: |
-| [2026](anual/2026.csv) | 2 151 |
+| [2026](anual/2026.csv) | 2 159 |
 | [2025](anual/2025.csv) | 2 255 |
 | [2024](anual/2024.csv) | 2 082 |
 | [2023](anual/2023.csv) | 1 513 |
 | [2022](anual/2022.csv) | 1 539 |
 | [2021](anual/2021.csv) | 1 416 |
 | [2020](anual/2020.csv) | 1 019 |
-| [2019](anual/2019.csv) | 1 140 |
+| [2019](anual/2019.csv) | 1 141 |
 | [2018](anual/2018.csv) | 926 |
 | [2017](anual/2017.csv) | 678 |
 
